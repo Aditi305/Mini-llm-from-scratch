@@ -1,17 +1,46 @@
-# My LLM Project
+# Mini LLM from Scratch 🧠✨
 
-This is a personal project to understand how Large Language Models work.
+This project is a **character-level Transformer-based Language Model** built completely from scratch using **PyTorch**, without using pretrained models.
 
-## What I built
-- Mini LLM using Transformer architecture (from scratch)
-- Fine-tuned GPT-2 using HuggingFace
+## 🚀 Features
+- Custom character tokenizer
+- Autoregressive language modeling
+- Self-attention mechanism (GPT-style)
+- Positional embeddings
+- Text generation
+- Trained on a custom text dataset
 
-## Tech Stack
-- Python
-- PyTorch
-- HuggingFace Transformers
+## 🏗️ Architecture
+- Embedding Layer
+- Positional Encoding
+- Self-Attention
+- Feed Forward Network
+- Layer Normalization
+- Linear Output Head
 
-## How to run
-pip install -r requirements.txt
-python train/train_mini.py
-python chat/chat.py
+## 📂 Project Structure
+My_LLM/
+│
+├── data/
+│ └── text.txt
+├── model/
+│ └── mini_llm.py
+├── train/
+│ └── train_mini.py
+├── chat/
+│ └── chat.py
+└── README.md
+
+
+## ▶️ How to Run
+
+### Create virtual environment
+```bash
+python -m venv venv
+venv\Scripts\activate
+pip install torch
+
+
+python -m train.train_mini
+
+python -m chat.chat
