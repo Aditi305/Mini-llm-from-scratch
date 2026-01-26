@@ -1,5 +1,11 @@
+# Virtual environment
 venv/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Model / cache files
 *.pt
 *.pth
 .cache/
