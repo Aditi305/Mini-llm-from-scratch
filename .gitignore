@@ -9,3 +9,4 @@ __pycache__/
 *.pt
 *.pth
 .cache/
+saved/gpt2_finetuned/model.safetensors
